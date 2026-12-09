@@ -43,6 +43,7 @@ REGION_MAPPING = {
     "Scots English Tây Hồ": "Vùng 1",
     "Scots English Nguyễn Tuân": "Vùng 1",
     "Scots English Hoàng Đạo Thúy": "Vùng 1",
+    "Scots English Hoang Ngan": "Vùng 1",  # tên mới của Hoàng Đạo Thúy (mã lớp HDT/HGN)
     "Scots English Hoàng Quốc Việt": "Vùng 1",
     "Scots English Trung Văn": "Vùng 1",
     "Scots English Hải Dương": "Vùng 5",
@@ -77,7 +78,7 @@ REGION_MAPPING = {
     "Scots English Phan Văn Trị": "Vùng 7",
     "Scots English Celadon - Tân Phú": "Vùng 8",
     "Scots English Phạm Văn Chiêu": "Vùng 8",
-    "Scots English Grand Park": "Vùng 8",
+    "Scots English Vinhomes Grand Park": "Vùng 8",
 }
 
 
